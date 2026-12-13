@@ -1,0 +1,12 @@
+# Ambiente virtual
+keylogger/venv/
+
+# Cache Python
+__pycache__/
+*.pyc
+
+# Arquivos de configuração local
+.env
+
+# Configurações da IDE
+.vscode/
